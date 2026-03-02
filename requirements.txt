@@ -1,0 +1,7 @@
+discord.py[voice]
+PyNaCl
+edge-tts
+requests
+yt-dlp
+python-dotenv
+
